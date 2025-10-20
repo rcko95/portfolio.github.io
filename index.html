@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio moderne d'un développeur web junior: projets HTML, CSS et JS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Portfolio · Développeur Web Junior</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">rcko.dev</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Basculer le thème">☀️</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="band-hero-about">
+      <section id="home" class="section hero band band-1">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">Développeur web junior</p>
+            <h1>J’apprends, je code et j’évolue pour créer un web plus clair et plus accessible.
+            </h1>
+            <p class="lead">Autodidacte et passionné par le web, je conçois des interfaces modernes, accessibles et
+              soignées en <strong>HTML</strong>, <strong>CSS</strong> et <strong>JavaScript</strong>.
+              Avec la volonté constante de créer un web plus simple et plus humain. — <strong>
+                <em>
+                  chaque projet, chaque ligne de code
+                  est une nouvelle étape pour devenir un meilleur développeur.
+                </em>
+              </strong>
+            </p>
+            <div class="cta">
+              <a class="btn primary" href="#projects">Voir mes projets</a>
+              <a class="btn ghost" href="#contact">Me contacter</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img class="cv-illustration" src="assets/cv.png" alt="Aperçu du CV">
+            <a class="cv-card" href="assets/cv.pdf" download="cv_Ricardo_Marques.pdf">
+              <span class="cv-title">Mon CV (PDF)</span>
+              <span class="cv-meta">Télécharger • ~1–2 Mo</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section band band-2">
+        <div class="container about-grid">
+          <div class="about-card">
+            <h2>À propos</h2>
+            <p>
+              💻 Passionné d’informatique depuis l’enfance, j’aime comprendre, modifier et <strong>créer</strong>.
+            </p>
+            <p>
+              🤝 Mon expérience en <strong>gestion de communauté</strong> m’a permis de renforcer mon leadership et mon
+              esprit collaboratif.
+            </p>
+            <p>
+              🚀 Depuis décembre 2024, en reconversion vers le développement web, je m'entraîne et apprends constamment
+              pour progresser et réaliser des projets modernes et accessibles.
+            </p>
+            <ul class="chips">
+              <li>HTML sémantique</li>
+              <li>CSS Grid/Flex</li>
+              <li>Accessibilité</li>
+              <li>Responsive</li>
+              <li>Vanilla JS</li>
+              <li>Versioning Git</li>
+            </ul>
+          </div>
+          <div class="about-media">
+            <img class="about-img" src="assets/apropos.jpg" alt="Illustration – À propos">
+            <a class="cv-card github-card" href="https://github.com/rcko95" target="_blank" rel="noopener">
+              <span class="cv-title">Mon GitHub</span>
+              <span class="cv-meta">@rcko95</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="projects" class="section band band-3">
+      <div class="container">
+        <h2>Projets récents</h2>
+        <div class="projects-grid">
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/htmlcsstest7.github.io/" target="_blank" rel="noopener">
+              <img src="assets/htmlcsstest7.jpg" alt="Aperçu htmlcsstest7.github.io" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>htmlcsstest7.github.io</h3>
+              <p class="desc">Exercice Frontend Mentor: carte propre avec typographie soignée.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/htmlcsstest7.github.io/" class="btn sm" target="_blank"
+                  rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/htmlcsstest7.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/htmlcsstest5.github.io/" target="_blank" rel="noopener">
+              <img src="assets/htmlcsstest5.jpg" alt="Aperçu htmlcsstest5.github.io" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>htmlcsstest5.github.io</h3>
+              <p class="desc">Pratique des layouts et des cartes responsives en CSS pur.</p>
+              <div class="tags"><span>Responsive</span><span>Grid</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/htmlcsstest5.github.io/" class="btn sm" target="_blank"
+                  rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/htmlcsstest5.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/htmlcsstest6.github.io/" target="_blank" rel="noopener">
+              <img src="assets/htmlcsstest6.jpg" alt="Aperçu htmlcsstest6.github.io" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>htmlcsstest6.github.io</h3>
+              <p class="desc">QR code component: focus alignements, espacement et contraste.</p>
+              <div class="tags"><span>UI</span><span>Accessibilité</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/htmlcsstest6.github.io/" class="btn sm" target="_blank"
+                  rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/htmlcsstest6.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/htmlcsstest4.github.io/" target="_blank" rel="noopener">
+              <img src="assets/htmlcsstest4.jpg" alt="Aperçu htmlcsstest4.github.io" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>htmlcsstest4.github.io</h3>
+              <p class="desc">Blog preview card: composant UI fidèle au design fourni.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/htmlcsstest4.github.io/" class="btn sm" target="_blank"
+                  rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/htmlcsstest4.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/htmlcsstest3.github.io/" target="_blank" rel="noopener">
+              <img src="assets/htmlcsstest3.jpg" alt="Aperçu htmlcsstest3.github.io" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>htmlcsstest3.github.io</h3>
+              <p class="desc">Profil simple avec liens sociaux; mise en page propre et lisible.</p>
+              <div class="tags"><span>Layout</span><span>Typo</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/htmlcsstest3.github.io/" class="btn sm" target="_blank"
+                  rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/htmlcsstest3.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/htmlcsstest2.github.io/" target="_blank" rel="noopener">
+              <img src="assets/htmlcsstest2.jpg" alt="Aperçu htmlcsstest2.github.io" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>htmlcsstest2.github.io</h3>
+              <p class="desc">Variantes de styles et tests CSS simples, publiés en Pages.</p>
+              <div class="tags"><span>CSS</span><span>UI</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/htmlcsstest2.github.io/" class="btn sm" target="_blank"
+                  rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/htmlcsstest2.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Navigation vers autres collections -->
+        <div class="projects-nav">
+          <button class="nav-arrow" id="showMoreProjects" aria-label="Voir plus de projets">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <span>Plus de projets</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section projets supplémentaires (cachée par défaut) -->
+    <section id="more-projects" class="section band band-3" style="display: none;">
+      <div class="container">
+        <h2>Autres projets</h2>
+        <div class="projects-grid">
+          <article class="card project">
+            <a class="thumb" href="https://rcko95.github.io/" target="_blank" rel="noopener">
+              <img src="assets/resto.jpg" alt="Aperçu Site Restaurant" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>Site Restaurant</h3>
+              <p class="desc">Site vitrine avec sections restaurant, équipe et formulaire de contact.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>Layout</span></div>
+              <div class="actions">
+                <a href="https://rcko95.github.io/" class="btn sm" target="_blank" rel="noopener">Live</a>
+                <a href="https://github.com/rcko95/rcko95.github.io" class="btn sm ghost" target="_blank"
+                  rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projets vides pour maintenir la grille -->
+          <article class="card project empty"></article>
+          <article class="card project empty"></article>
+          <article class="card project empty"></article>
+          <article class="card project empty"></article>
+          <article class="card project empty"></article>
+        </div>
+
+        <!-- Navigation retour -->
+        <div class="projects-nav">
+          <button class="nav-arrow" id="hideMoreProjects" aria-label="Retour aux projets principaux">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <span>Retour</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section band band-4">
+      <div class="container contact">
+        <h2>Contact</h2>
+        <p>Une question, une idée ou juste envie d’échanger ? Je suis toujours partant pour discuter tech et projets.
+        </p>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:rico.marques95@gmail.com">rico.marques95@gmail.com</a>
+          <a class="btn ghost" href="https://discord.com/users/1429859590048190477" target="_blank" rel="noopener"
+            aria-label="Discord">
+            <img src="assets/discord.png" alt="Discord" width="20" height="20">
+            Discord
+          </a>
+          <a class="btn primary" href="https://www.linkedin.com/in/ricardo-marques-436580306/" target="_blank"
+            rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 · <a href="https://github.com/rcko95" class="git">rcko GitHub</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Défilement fluide pour les liens d'ancrage
+    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId.length > 1) {
+          e.preventDefault();
+          document.querySelector(targetId).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Changement de thème avec localStorage
+    var themeToggle = document.querySelector('.theme-toggle');
+    var storedTheme = localStorage.getItem('theme');
+    var htmlEl = document.documentElement;
+    // Thème sombre par défaut
+    if (!storedTheme) {
+      htmlEl.setAttribute('data-theme', 'dark');
+      localStorage.setItem('theme', 'dark');
+    } else {
+      htmlEl.setAttribute('data-theme', storedTheme);
+    }
+    // Définir l'icône selon le thème actuel
+    function updateThemeIcon() {
+      var isDark = htmlEl.getAttribute('data-theme') !== 'light';
+      themeToggle.textContent = isDark ? '☀️' : '🌙';
+      themeToggle.setAttribute('aria-label', isDark ? 'Passer en thème clair' : 'Passer en thème sombre');
+    }
+    updateThemeIcon();
+
+    themeToggle.addEventListener('click', function () {
+      var current = htmlEl.getAttribute('data-theme');
+      var next = current === 'light' ? 'dark' : 'light';
+      htmlEl.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      updateThemeIcon();
+    });
+
+    // Menu mobile
+    var navToggle = document.querySelector('.nav-toggle');
+    var navLinks = document.querySelector('.nav-links');
+    navToggle.addEventListener('click', function () {
+      navLinks.classList.toggle('open');
+      var expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+      navToggle.setAttribute('aria-expanded', (!expanded).toString());
+    });
+
+    // Navigation entre les projets
+    var showMoreBtn = document.getElementById('showMoreProjects');
+    var hideMoreBtn = document.getElementById('hideMoreProjects');
+    var moreProjectsSection = document.getElementById('more-projects');
+    var projectsSection = document.getElementById('projects');
+
+    showMoreBtn.addEventListener('click', function () {
+      projectsSection.style.display = 'none';
+      moreProjectsSection.style.display = 'block';
+      moreProjectsSection.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    hideMoreBtn.addEventListener('click', function () {
+      moreProjectsSection.style.display = 'none';
+      projectsSection.style.display = 'block';
+      projectsSection.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+
+</html>
